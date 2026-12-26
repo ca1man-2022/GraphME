@@ -10,6 +10,7 @@
   -  GraphME公众号编辑手册V3 
   - 【以标题+姓名重命名此文件】论文解读模板.md
   - 【以标题+姓名重命名此文件】普通推文模板.docx
+  - Managing_Editor_list.md ✍️责任编辑名单已更新,小编如遇问题联系Ta们🤗
  
  [GraphME实验室官网](https://mingli-ai.github.io/graphme.github.io/)
 
